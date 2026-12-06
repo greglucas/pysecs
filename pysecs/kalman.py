@@ -343,7 +343,13 @@ class KalmanSECS:
                     continue
             break
 
-        K = np.linalg.solve(S, PHt.T).T
+        # Equilibrate S to unit diagonal before solving. Joint fits mix
+        # observations with wildly different units (T vs A/m^2), so S can
+        # span many orders of magnitude and an unscaled solve loses
+        # accuracy in a BLAS-dependent way. K = P H^T S^-1 is unchanged.
+        d = 1.0 / np.sqrt(np.diag(S))
+        S_eq = S * np.outer(d, d)
+        K = (np.linalg.solve(S_eq, PHt.T * d[:, np.newaxis]) * d[:, np.newaxis]).T
         m = m + K @ nu
         # Joseph form for numerical stability (keeps P symmetric PSD)
         ImKH = np.eye(len(m)) - K @ H
