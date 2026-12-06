@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:18.058** total execution time for 9 files **from examples**:
+**00:18.012** total execution time for 9 files **from examples**:
 
 .. container::
 
@@ -33,29 +33,29 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_examples_plot_animation.py` (``plot_animation.py``)
-     - 00:15.195
+     - 00:15.158
      - 0.0
    * - :ref:`sphx_glr_examples_plot_epsilon_selection.py` (``plot_epsilon_selection.py``)
-     - 00:01.131
+     - 00:01.156
      - 0.0
    * - :ref:`sphx_glr_examples_plot_joint_fit.py` (``plot_joint_fit.py``)
-     - 00:00.527
+     - 00:00.522
      - 0.0
    * - :ref:`sphx_glr_examples_plot_auto_grid.py` (``plot_auto_grid.py``)
-     - 00:00.290
+     - 00:00.285
      - 0.0
    * - :ref:`sphx_glr_examples_plot_J_surface.py` (``plot_J_surface.py``)
      - 00:00.279
      - 0.0
    * - :ref:`sphx_glr_examples_plot_robust_kalman.py` (``plot_robust_kalman.py``)
-     - 00:00.274
+     - 00:00.260
      - 0.0
    * - :ref:`sphx_glr_examples_plot_B_curl_free.py` (``plot_B_curl_free.py``)
-     - 00:00.144
+     - 00:00.140
      - 0.0
    * - :ref:`sphx_glr_examples_plot_internal_external.py` (``plot_internal_external.py``)
-     - 00:00.130
+     - 00:00.127
      - 0.0
    * - :ref:`sphx_glr_examples_plot_B_divergence_free.py` (``plot_B_divergence_free.py``)
-     - 00:00.087
+     - 00:00.085
      - 0.0
