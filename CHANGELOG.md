@@ -1,5 +1,19 @@
 # Changelog
 
+## Unreleased
+
+### Bug fixes
+
+- `KalmanSECS` measurement updates equilibrate the innovation covariance
+  before solving. Joint magnetic field + current fits mix observations with
+  very different units, and the unscaled solve lost accuracy in a
+  BLAS-dependent way (up to ~1e-2 relative error in the curl-free amplitudes).
+
+### Maintenance
+
+- Added support for Python 3.15: classifier, test matrix, and a CI job that
+  builds the wheel and runs the tests against the installed wheel.
+
 ## v0.5.0 (2026-12-06)
 
 ### New features
