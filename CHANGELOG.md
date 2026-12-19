@@ -11,8 +11,7 @@
 
 ### Maintenance
 
-- Added support for Python 3.15: classifier, test matrix, and a CI job that
-  builds the wheel and runs the tests against the installed wheel.
+- Added support for Python 3.15: classifier and test matrix.
 
 ## v0.5.0 (2026-12-06)
 
